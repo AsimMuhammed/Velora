@@ -1,0 +1,3 @@
+- [VELORA Stack & Auth](velora-stack-auth.md) — JWT (15m access / 30d refresh) via SESSION_SECRET; bcrypt cost 12; setAuthTokenGetter wires custom-fetch in AuthContext.
+- [Orval Collision Rule](orval-collision-rule.md) — Never name OpenAPI body components after the operation (e.g. CreateNoteBody); always entity-shaped names (NoteInput) to prevent TS2308 collision.
+- [Seed Password](velora-seed.md) — All seed users share password "Password123!"; hash generated from bcryptjs at api-server node_modules path.
