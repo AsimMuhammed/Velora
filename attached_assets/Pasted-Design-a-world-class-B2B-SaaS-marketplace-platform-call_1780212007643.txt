@@ -1,0 +1,361 @@
+Design a world-class B2B SaaS marketplace platform called VELORA.
+
+VELORA is a premium digital procurement ecosystem that connects Hotels, Restaurants, Cafés (HoReCa) and hospitality businesses with verified suppliers, distributors, and merchants across the Middle East.
+
+The platform should combine the business power of Alibaba, Amazon Business, Faire, and Shopify B2B, while maintaining a modern Luxury-Tech identity inspired by premium SaaS platforms such as Stripe, Linear, Notion, and Ramp.
+
+BRAND IDENTITY
+
+Brand Name: VELORA
+
+Tagline:
+Connecting HoReCa to Trusted Supply
+
+Brand Values:
+
+* Trust
+* Efficiency
+* Business Growth
+* Innovation
+* Digital Transformation
+* Supply Chain Connectivity
+
+Visual Personality:
+
+* Premium
+* Professional
+* Modern
+* Minimalist
+* Luxury Technology
+* Enterprise-grade
+
+COLOR SYSTEM
+
+Primary Gold:
+#D4AF37
+
+Midnight Black:
+#0B0B0D
+
+Dark Surface:
+#16181D
+
+White:
+#FFFFFF
+
+Light Gray:
+#F3F4F6
+
+Accent Blue:
+#2563EB
+
+Success:
+#10B981
+
+Warning:
+#F59E0B
+
+Error:
+#EF4444
+
+Typography:
+Inter
+
+Design Style:
+Luxury Tech
+
+UI Characteristics:
+
+* Clean layouts
+* Large spacing
+* Minimalist cards
+* Soft shadows
+* Rounded corners (12px)
+* Elegant animations
+* Modern dashboards
+* Enterprise SaaS feel
+
+==================================
+PUBLIC WEBSITE
+==============
+
+Navigation:
+
+* Home
+* Marketplace
+* Suppliers
+* Categories
+* Solutions
+* Pricing
+* Resources
+* Contact
+* Login
+* Register
+
+Hero Section:
+
+Headline:
+Connecting HoReCa Businesses with Trusted Suppliers
+
+Subheadline:
+Find coffee equipment, café technology, furniture, packaging, hospitality solutions and business services from verified suppliers.
+
+Primary CTA:
+Find Suppliers
+
+Secondary CTA:
+Become a Supplier
+
+Background:
+Digital supply-chain network visualization with subtle luxury gold accents.
+
+Sections:
+
+1. Hero
+2. Why VELORA
+3. Featured Suppliers
+4. Marketplace Categories
+5. Platform Benefits
+6. Success Stories
+7. How It Works
+8. Pricing
+9. FAQ
+10. Footer
+
+==================================
+BUYER PORTAL
+============
+
+Dashboard:
+
+* Overview
+* RFQs
+* Orders
+* Suppliers
+* Saved Suppliers
+* Messages
+* Invoices
+* Notifications
+* Settings
+
+Marketplace:
+
+* Search
+* Categories
+* Supplier Discovery
+* Product Listings
+* Supplier Comparison
+* Reviews
+
+RFQ Center:
+
+* Create RFQ
+* Open RFQs
+* Received Quotations
+* Compare Quotations
+* Award Supplier
+* RFQ History
+
+Orders:
+
+* Draft
+* Pending
+* Approved
+* In Progress
+* Delivered
+* Cancelled
+
+Supplier Directory:
+
+* Verified Suppliers
+* Top Rated Suppliers
+* Saved Suppliers
+* Supplier Profiles
+
+==================================
+MERCHANT PORTAL
+===============
+
+Dashboard:
+
+* Revenue
+* Orders
+* Customers
+* Inventory
+* Products
+* Analytics
+
+Products:
+
+* Add Product
+* Categories
+* Pricing
+* Promotions
+* Inventory Management
+
+Customers:
+
+* Leads
+* Active Customers
+* Requests
+* Purchase History
+
+Reports:
+
+* Sales Analytics
+* Revenue Reports
+* Product Performance
+
+==================================
+SUPPLIER PORTAL
+===============
+
+Dashboard:
+
+* Overview
+* Leads
+* RFQs
+* Orders
+* Revenue
+* Analytics
+* Notifications
+
+Products:
+
+* Product Catalog
+* Product Variants
+* Pricing
+* Inventory
+* Digital Catalog Download
+
+Quotation Center:
+
+* New RFQs
+* Submit Quotations
+* Active Quotations
+* Accepted Quotes
+* Rejected Quotes
+* Quote Analytics
+
+Leads Management:
+
+* New Leads
+* Contacted
+* Negotiation
+* Won
+* Lost
+
+Analytics:
+
+* Revenue Analytics
+* Product Analytics
+* Conversion Rate
+* Customer Insights
+* Market Intelligence
+
+Company Profile:
+
+* About Company
+* Certifications
+* Gallery
+* Projects
+* Reviews
+* Team Members
+
+==================================
+SUPER ADMIN PORTAL
+==================
+
+Executive Dashboard:
+
+* Total Revenue
+* Active Users
+* Suppliers
+* Buyers
+* Merchants
+* RFQs
+* Orders
+* Platform Growth
+* Financial Performance
+
+User Management:
+
+* Buyers
+* Suppliers
+* Merchants
+* Administrators
+* Verification Requests
+* Suspended Accounts
+
+Supplier Management:
+
+* Applications
+* Verification
+* Compliance
+* Certifications
+* Ratings
+* Performance Monitoring
+
+Marketplace Management:
+
+* Categories
+* Products
+* Featured Listings
+* Promotions
+
+Financial Management:
+
+* Subscription Plans
+* Commissions
+* Payments
+* Invoices
+* Payouts
+* Financial Reports
+
+CMS:
+
+* Homepage Content
+* Banners
+* Blog
+* Resources
+* FAQ
+* Marketing Pages
+
+Analytics:
+
+* User Analytics
+* Supplier Analytics
+* Revenue Analytics
+* Platform KPIs
+* Growth Metrics
+
+==================================
+DATABASE STRUCTURE
+==================
+
+Core Entities:
+
+* Users
+* Companies
+* Buyers
+* Merchants
+* Suppliers
+* Products
+* Categories
+* RFQs
+* Quotations
+* Orders
+* Payments
+* Reviews
+* Messages
+* Notifications
+* Subscriptions
+* Analytics
+
+==================================
+DESIGN DIRECTION
+================
+
+Create a complete UX/UI design system, sitemap, user flow, dashboard ecosystem, responsive web application, mobile-first experience, component library, and enterprise SaaS marketplace architecture.
+
+The final design should look like a billion-dollar startup capable of scaling across Iraq, GCC countries, and the entire MENA region, positioning VELORA as the leading procurement and supply-chain platform for the hospitality industry.
