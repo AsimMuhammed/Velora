@@ -1,0 +1,146 @@
+I have uploaded the official VELORA logo.
+
+This logo is now the single source of truth for the entire platform identity.
+
+Analyze the logo and extract:
+
+* Primary color palette
+* Secondary colors
+* Accent colors
+* Typography style
+* Visual personality
+* Brand characteristics
+* Design language
+
+Then redesign and unify the entire application around the logo.
+
+Requirements:
+
+* Keep all existing functionality unchanged.
+* Keep database, PostgreSQL schema, APIs, authentication, RBAC, backend architecture, and business logic unchanged.
+* Do NOT rebuild the project.
+* Do NOT modify workflows or data models.
+* Refactor only UI, UX, branding, design system, and visual consistency.
+
+Apply the VELORA brand identity across:
+
+PUBLIC EXPERIENCE
+
+* Landing Page
+* Homepage
+* Categories
+* Marketplace
+* Supplier Directory
+* Product Listings
+* Product Details
+* Search Experience
+* About Us
+* Contact Us
+
+AUTHENTICATION
+
+* Login
+* Registration
+* Forgot Password
+* Verification Flows
+
+BUYER PORTAL
+
+* Dashboard
+* Orders
+* Requests
+* Favorites
+* Messages
+* Notifications
+* Profile
+
+SUPPLIER PORTAL
+
+* Dashboard
+* Products
+* Inventory
+* Orders
+* Analytics
+* Messages
+* Profile
+
+ADMIN PANEL
+
+* Dashboard
+* User Management
+* Supplier Management
+* Product Management
+* Marketplace Monitoring
+* Analytics
+* Settings
+
+Create a complete enterprise-grade design system:
+
+* Global color tokens
+* Typography scale
+* Grid system
+* Spacing system
+* Button system
+* Form system
+* Table system
+* Card system
+* Modal system
+* Dashboard widgets
+* Status indicators
+* Notification system
+* Mobile responsive components
+
+Design Style:
+
+* Premium B2B SaaS
+* Enterprise-grade platform
+* Modern and minimalist
+* High trust
+* Highly scalable
+* Mobile responsive
+* Accessibility friendly
+* Professional and international
+
+Visual Inspiration:
+
+* Shopify
+* Stripe
+* Linear
+* HubSpot
+* Notion
+* Alibaba Business
+
+Important Brand Direction:
+
+VELORA is NOT a simple e-commerce store.
+
+VELORA is a technology-enabled B2B supply ecosystem connecting HoReCa businesses (Hotels, Restaurants, Cafés) with verified suppliers.
+
+The platform should communicate:
+
+* Trust
+* Reliability
+* Professional sourcing
+* Supply-chain intelligence
+* Digital transformation
+* Business growth
+* Marketplace connectivity
+
+Avoid generic e-commerce aesthetics.
+
+Do not make the platform look like:
+
+* Amazon clone
+* Generic online store
+* Consumer shopping website
+
+Instead, make it feel like:
+
+* A modern SaaS platform
+* A procurement ecosystem
+* A professional B2B marketplace
+* A technology company serving the HoReCa industry
+
+Every screen should immediately communicate that VELORA is the central infrastructure layer connecting suppliers and hospitality businesses through technology.
+
+Create a unique visual identity that reflects the VELORA brand and aligns every UI element with the uploaded logo.
